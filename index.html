@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Year Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Year Predictor</h1>
+        <small>Enter the current year to predict the next year</small>
+
+        <input type="number" id="currentYear" placeholder="e.g., 2024" min="1900" max="3000">
+
+        <button onclick="predictYear()">Predict the Year</button>
+
+        <div id="loading" class="loader"></div>
+        <p id="loading-text" class="loading-text-style" style="display: none;">Calculating next year with AI...</p>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
